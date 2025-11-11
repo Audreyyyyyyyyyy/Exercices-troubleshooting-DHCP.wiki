@@ -17,7 +17,7 @@ Analyse : Cela explique les coupures : quand deux machines partagent la même IP
 <img width="1235" height="775" alt="image" src="https://github.com/user-attachments/assets/9b485b16-2bca-4bc8-890b-ccc15b84a226" />
 <img width="1233" height="756" alt="image" src="https://github.com/user-attachments/assets/c6a8bb1c-d380-42cb-899f-11c9e1efe2f1" />
 
-### Liste des outils 👍
+### Liste des outils:
 Wireshark, nano, ping, ip a, dhcpd -d, named -g
 
 
