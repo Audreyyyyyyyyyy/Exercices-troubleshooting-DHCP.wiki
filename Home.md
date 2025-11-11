@@ -8,10 +8,15 @@ En observant le réseau de WoodyToys, j’ai remarqué que les deux machines, ce
 ## 2. Collecte des symptômes
 
 Machine utilisée : PC de la direction et PC de l’atelier
+
 But : Vérifier les adresses IP attribuées
+
 Commande utilisée : ip a
+
 Résultat attendu : Chaque machine doit avoir une IP différente (par exemple 192.168.0.11 et 192.168.0.12).
+
 Résultat obtenu : Les deux machines ont la même adresse IP (192.168.0.10).
+
 Analyse : Cela explique les coupures : quand deux machines partagent la même IP, une seule peut communiquer correctement avec Internet.
 
 <img width="1235" height="775" alt="image" src="https://github.com/user-attachments/assets/9b485b16-2bca-4bc8-890b-ccc15b84a226" />
