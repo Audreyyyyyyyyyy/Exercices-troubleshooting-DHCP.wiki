@@ -30,7 +30,7 @@ Le consultant a modifié la configuration du DHCP en limitant la plage d’adres
 
 ## 4. Proposition de solution
 
-J’ai corrigé le problème en modifiant la configuration du serveur DHCP. La plage d’adresses IP a été élargie pour permettre d’attribuer des adresses différentes à chaque machine. Après avoir redémarré le serveur et les deux postes, j’ai vérifié avec la commande ip a que les ordinateurs avaient bien des IP distinctes. j'ai fait un test de connexion avec "ping 8.8.8.8" a confirmé que tout fonctionnait normalement : les deux machines peuvent maintenant se connecter à Internet en même temps, et la connexion est stable.
+J’ai corrigé le problème en modifiant la configuration du serveur DHCP. La plage d’adresses IP a été élargie pour permettre d’attribuer des adresses différentes à chaque machine. Après avoir redémarré le serveur et les deux postes, j’ai vérifié avec la commande ip a que les ordinateurs avaient bien des IP distinctes. j'ai fait un test de connexion avec "ping 8.8.8.8" et maintenant tout fonctionne normalement : les deux machines peuvent se connecter à Internet en même temps, et la connexion est stable.
 
 <img width="1225" height="744" alt="image" src="https://github.com/user-attachments/assets/06d42977-c7e9-4d62-93c2-aabf0201daad" />
 <img width="1209" height="723" alt="image" src="https://github.com/user-attachments/assets/8c0f2873-0fb9-4a3c-972a-293fc424b43c" />
